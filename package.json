@@ -1,0 +1,10 @@
+{
+  "name": "codepad-cli",
+  "version": "2.7.0",
+  "description": "A coding agent for your terminal that runs on your own Ollama models.",
+  "license": "MIT",
+  "private": true,
+  "bin": { "codepad": "bin/codepad.js" },
+  "files": ["bin/", "codepad/*.py", "codepad/js_tool.js", "codepad/CHANGELOG.md", "codepad_cli.py"],
+  "engines": { "node": ">=14.14" }
+}

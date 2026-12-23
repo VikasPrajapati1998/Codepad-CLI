@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codepad-cli"
+version = "2.7.0"
+description = "A coding agent for your terminal that runs on your own Ollama models."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = ["prompt_toolkit>=3.0"]        # the typing box and its menus; runs without it too
+
+[project.optional-dependencies]
+full = ["prompt_toolkit", "pypdf"]
+
+[project.scripts]
+codepad = "codepad.main:main"
+
+[tool.setuptools]
+packages = ["codepad"]
+
+[tool.setuptools.package-data]
+codepad = ["CHANGELOG.md", "js_tool.js"]
